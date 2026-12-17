@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}
+.c{fill:#f0f6fc}.dim{fill:#8b949e}.ok{fill:#3fb950;font-weight:bold}.h{fill:#f0f6fc;font-size:16px;font-weight:bold}
+.wire{stroke:#30363d;stroke-width:2;fill:none;stroke-dasharray:6 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+@keyframes L0{0%,8%{opacity:1}9%,94%{opacity:.25}98%,100%{opacity:1}}
+@keyframes C0{0%,8%{opacity:0;transform:translateX(0)}8.5%{opacity:1;transform:translateX(0)}17.5%{opacity:1;transform:translateX(550px)}18%,100%{opacity:0;transform:translateX(550px)}}
+@keyframes R0{0%,18%{opacity:0}19%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes L1{0%,22%{opacity:1}23%,94%{opacity:.25}98%,100%{opacity:1}}
+@keyframes C1{0%,22%{opacity:0;transform:translateX(0)}22.5%{opacity:1;transform:translateX(0)}31.5%{opacity:1;transform:translateX(550px)}32%,100%{opacity:0;transform:translateX(550px)}}
+@keyframes R1{0%,32%{opacity:0}33%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes L2{0%,36%{opacity:1}37%,94%{opacity:.25}98%,100%{opacity:1}}
+@keyframes C2{0%,36%{opacity:0;transform:translateX(0)}36.5%{opacity:1;transform:translateX(0)}45.5%{opacity:1;transform:translateX(550px)}46%,100%{opacity:0;transform:translateX(550px)}}
+@keyframes R2{0%,46%{opacity:0}47%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes L3{0%,50%{opacity:1}51%,94%{opacity:.25}98%,100%{opacity:1}}
+@keyframes C3{0%,50%{opacity:0;transform:translateX(0)}50.5%{opacity:1;transform:translateX(0)}59.5%{opacity:1;transform:translateX(550px)}60%,100%{opacity:0;transform:translateX(550px)}}
+@keyframes R3{0%,60%{opacity:0}61%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes dim{0%,66%{opacity:1}70%,94%{opacity:.4}98%,100%{opacity:1}}
+@keyframes on{0%,66%{opacity:0}70%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes glow{0%,66%{stroke:#30363d}70%,94%{stroke:#3fb950}98%,100%{stroke:#30363d}}
+</style>
+<rect x="1" y="1" width="858" height="248" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="430" y="32" text-anchor="middle" class="dim" style="font-size:12px">auth migration · Firebase → Laravel Sanctum · full rewrite</text>
+<g style="animation:dim 8s infinite">
+<rect x="30" y="56" width="250" height="172" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<circle cx="52" cy="80" r="6" fill="#ffa657"/><text x="66" y="85" class="h">Firebase Auth</text>
+</g>
+<text x="266" y="85" text-anchor="end" class="dim" style="font-size:11px;opacity:0;animation:on 8s infinite">deprecated</text>
+<rect x="580" y="56" width="250" height="172" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2" style="animation:glow 8s infinite"/>
+<circle cx="602" cy="80" r="6" fill="#ff2d20"/><text x="616" y="85" class="h">Laravel Sanctum</text>
+<g style="opacity:0;animation:on 8s infinite"><rect x="768" y="72" width="48" height="18" rx="9" fill="#238636"/><text x="792" y="85" text-anchor="middle" style="fill:#fff;font-size:11px">live</text></g>
+<path d="M290 142 H568" class="wire"/><path d="M562 136 L570 142 L562 148" fill="none" stroke="#30363d" stroke-width="2"/>
+<text x="58" y="122" class="c" style="animation:L0 8s infinite">access tokens</text>
+<g style="opacity:0;animation:C0 8s infinite"><rect x="46" y="105" width="200" height="24" rx="6" fill="#1f2937" stroke="#58a6ff"/><text x="58" y="122" class="c">access tokens</text></g>
+<g style="opacity:0;animation:R0 8s infinite"><text x="608" y="122" class="c">access tokens</text><text x="808" y="122" class="ok" text-anchor="end">✓</text></g>
+<text x="58" y="150" class="c" style="animation:L1 8s infinite">roles &amp; permissions</text>
+<g style="opacity:0;animation:C1 8s infinite"><rect x="46" y="133" width="200" height="24" rx="6" fill="#1f2937" stroke="#58a6ff"/><text x="58" y="150" class="c">roles &amp; permissions</text></g>
+<g style="opacity:0;animation:R1 8s infinite"><text x="608" y="150" class="c">roles &amp; permissions</text><text x="808" y="150" class="ok" text-anchor="end">✓</text></g>
+<text x="58" y="178" class="c" style="animation:L2 8s infinite">password recovery</text>
+<g style="opacity:0;animation:C2 8s infinite"><rect x="46" y="161" width="200" height="24" rx="6" fill="#1f2937" stroke="#58a6ff"/><text x="58" y="178" class="c">password recovery</text></g>
+<g style="opacity:0;animation:R2 8s infinite"><text x="608" y="178" class="c">password recovery</text><text x="808" y="178" class="ok" text-anchor="end">✓</text></g>
+<text x="58" y="206" class="c" style="animation:L3 8s infinite">email delivery</text>
+<g style="opacity:0;animation:C3 8s infinite"><rect x="46" y="189" width="200" height="24" rx="6" fill="#1f2937" stroke="#58a6ff"/><text x="58" y="206" class="c">email delivery</text></g>
+<g style="opacity:0;animation:R3 8s infinite"><text x="608" y="206" class="c">email delivery</text><text x="808" y="206" class="ok" text-anchor="end">✓</text></g>
+</svg>

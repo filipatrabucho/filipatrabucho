@@ -48,6 +48,10 @@ Rules engine handling hundreds of conditions, with daily recalculation, state hi
 **Authentication Migration (Firebase → Laravel Sanctum)**
 Full rewrite of the authentication system: tokens, permissions, password recovery, and email delivery.
 
+<p align="center">
+  <img src="assets/auth.svg" alt="Animated migration: tokens, permissions, password recovery and email delivery moving from Firebase Auth to Laravel Sanctum" width="100%" />
+</p>
+
 **Legacy System Modernization (C# → Laravel)**
 Rebuilt critical modules with an updated architecture and optimized database design.
 
