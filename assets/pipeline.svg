@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="190" viewBox="0 0 860 190">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;text-anchor:middle}
+.t{fill:#f0f6fc;font-size:15px;font-weight:bold}.s{fill:#8b949e;font-size:12px}
+.wire{stroke:#30363d;stroke-width:2;fill:none;stroke-dasharray:6 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+.n{fill:#161b22;stroke:#30363d;stroke-width:2;animation:pulse 4s infinite}
+@keyframes pulse{0%,30%,100%{stroke:#30363d}10%{stroke:#58a6ff}}
+</style>
+<rect x="1" y="1" width="858" height="188" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="430" y="32" class="s">invoicing pipeline · Primavera integration · zero manual steps</text>
+<path id="w1" class="wire" d="M185 112 H255"/><path id="w2" class="wire" d="M395 112 H465"/><path id="w3" class="wire" d="M605 112 H675"/>
+<g><rect class="n" x="45" y="80" width="140" height="64" rx="10"/><text x="115" y="108" class="t">API</text><text x="115" y="128" class="s">Primavera call</text></g>
+<g><rect class="n" style="animation-delay:1s" x="255" y="80" width="140" height="64" rx="10"/><text x="325" y="108" class="t">MySQL</text><text x="325" y="128" class="s">persist</text></g>
+<g><rect class="n" style="animation-delay:2s" x="465" y="80" width="140" height="64" rx="10"/><text x="535" y="108" class="t">PDF</text><text x="535" y="128" class="s">generate</text></g>
+<g><rect class="n" style="animation-delay:3s" x="675" y="80" width="140" height="64" rx="10"/><text x="745" y="108" class="t">Delivered</text><text x="745" y="128" class="s">email · done</text></g>
+<circle r="5" fill="#58a6ff"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.15;.25;1" calcMode="linear"><mpath href="#w1"/></animateMotion></circle>
+<circle r="5" fill="#3fb950"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.4;.5;1" calcMode="linear"><mpath href="#w2"/></animateMotion></circle>
+<circle r="5" fill="#d29922"><animateMotion dur="4s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.65;.75;1" calcMode="linear"><mpath href="#w3"/></animateMotion></circle>
+</svg>

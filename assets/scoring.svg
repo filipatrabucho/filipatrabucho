@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260">
+<defs><linearGradient id="gr" x1="0" x2="1"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#58a6ff"/></linearGradient></defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}
+.c{fill:#f0f6fc}.m{fill:#d2a8ff}.dim{fill:#8b949e}.big{fill:#f0f6fc;font-size:34px;font-weight:bold}
+.wire{stroke:#30363d;stroke-width:2;fill:none;stroke-dasharray:6 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+@keyframes d0{0%,6%{fill:#30363d}7%,92%{fill:#3fb950}96%,100%{fill:#30363d}}
+@keyframes r0{0%,6%,14%,100%{fill:transparent}7%,13%{fill:#1f2937}}
+@keyframes m0{0%,6%{opacity:0}7%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes d1{0%,14%{fill:#30363d}15%,92%{fill:#3fb950}96%,100%{fill:#30363d}}
+@keyframes r1{0%,14%,22%,100%{fill:transparent}15%,21%{fill:#1f2937}}
+@keyframes m1{0%,14%{opacity:0}15%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes d2{0%,22%{fill:#30363d}23%,92%{fill:#3fb950}96%,100%{fill:#30363d}}
+@keyframes r2{0%,22%,30%,100%{fill:transparent}23%,29%{fill:#1f2937}}
+@keyframes m2{0%,22%{opacity:0}23%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes d3{0%,30%{fill:#30363d}31%,92%{fill:#f85149}96%,100%{fill:#30363d}}
+@keyframes r3{0%,30%,38%,100%{fill:transparent}31%,37%{fill:#1f2937}}
+@keyframes m3{0%,30%{opacity:0}31%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes d4{0%,38%{fill:#30363d}39%,92%{fill:#3fb950}96%,100%{fill:#30363d}}
+@keyframes r4{0%,38%,46%,100%{fill:transparent}39%,45%{fill:#1f2937}}
+@keyframes m4{0%,38%{opacity:0}39%,92%{opacity:1}96%,100%{opacity:0}}
+@keyframes g{0%,46%{stroke-dashoffset:364.4}66%,92%{stroke-dashoffset:80.2}100%{stroke-dashoffset:364.4}}
+@keyframes s0{0%,46%{opacity:0}46.01%,49%{opacity:1}49.01%,100%{opacity:0}}
+@keyframes s1{0%,49%{opacity:0}49.01%,52%{opacity:1}52.01%,100%{opacity:0}}
+@keyframes s2{0%,52%{opacity:0}52.01%,55%{opacity:1}55.01%,100%{opacity:0}}
+@keyframes s3{0%,55%{opacity:0}55.01%,58%{opacity:1}58.01%,100%{opacity:0}}
+@keyframes s4{0%,58%{opacity:0}58.01%,61%{opacity:1}61.01%,100%{opacity:0}}
+@keyframes s5{0%,61%{opacity:0}61.01%,64%{opacity:1}64.01%,100%{opacity:0}}
+@keyframes s6{0%,64%{opacity:0}64.01%,92%{opacity:1}92.01%,100%{opacity:0}}
+@keyframes sp{0%,66%{stroke-dashoffset:200}86%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:200}}
+@keyframes ld{0%,85%{opacity:0}87%,92%{opacity:1}100%{opacity:0}}
+</style>
+<rect x="1" y="1" width="858" height="258" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="430" y="32" text-anchor="middle" class="dim" style="font-size:12px">financial scoring engine · rules → score → daily history</text>
+<rect x="28" y="59" width="440" height="26" rx="6" style="animation:r0 8s infinite"/>
+<circle cx="46" cy="72" r="6" style="animation:d0 8s infinite"/>
+<text x="64" y="78" class="dim">rule 001</text><text x="150" y="78" class="c">payment_delays</text><text x="330" y="78" class="m">&lt;= 2</text>
+<text x="455" y="78" text-anchor="end" style="fill:#3fb950;opacity:0;animation:m0 8s infinite">pass</text>
+<rect x="28" y="89" width="440" height="26" rx="6" style="animation:r1 8s infinite"/>
+<circle cx="46" cy="102" r="6" style="animation:d1 8s infinite"/>
+<text x="64" y="108" class="dim">rule 047</text><text x="150" y="108" class="c">debt_ratio</text><text x="330" y="108" class="m">&lt; 0.4</text>
+<text x="455" y="108" text-anchor="end" style="fill:#3fb950;opacity:0;animation:m1 8s infinite">pass</text>
+<rect x="28" y="119" width="440" height="26" rx="6" style="animation:r2 8s infinite"/>
+<circle cx="46" cy="132" r="6" style="animation:d2 8s infinite"/>
+<text x="64" y="138" class="dim">rule 112</text><text x="150" y="138" class="c">revenue_growth</text><text x="330" y="138" class="m">&gt; 5%</text>
+<text x="455" y="138" text-anchor="end" style="fill:#3fb950;opacity:0;animation:m2 8s infinite">pass</text>
+<rect x="28" y="149" width="440" height="26" rx="6" style="animation:r3 8s infinite"/>
+<circle cx="46" cy="162" r="6" style="animation:d3 8s infinite"/>
+<text x="64" y="168" class="dim">rule 238</text><text x="150" y="168" class="c">open_disputes</text><text x="330" y="168" class="m">= 0</text>
+<text x="455" y="168" text-anchor="end" style="fill:#f85149;opacity:0;animation:m3 8s infinite">fail</text>
+<rect x="28" y="179" width="440" height="26" rx="6" style="animation:r4 8s infinite"/>
+<circle cx="46" cy="192" r="6" style="animation:d4 8s infinite"/>
+<text x="64" y="198" class="dim">rule 391</text><text x="150" y="198" class="c">sector_risk</text><text x="330" y="198" class="m">!= high</text>
+<text x="455" y="198" text-anchor="end" style="fill:#3fb950;opacity:0;animation:m4 8s infinite">pass</text>
+<text x="64" y="238" class="dim">… +300 more conditions</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s0 8s infinite">0</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s1 8s infinite">13</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s2 8s infinite">26</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s3 8s infinite">39</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s4 8s infinite">52</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s5 8s infinite">65</text>
+<text x="620" y="138" text-anchor="middle" class="big" style="opacity:0;animation:s6 8s infinite">78</text>
+<path d="M490 124 H540" class="wire"/><path d="M534 118 L542 124 L534 130" fill="none" stroke="#30363d" stroke-width="2"/>
+<circle cx="620" cy="124" r="58" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="620" cy="124" r="58" fill="none" stroke="url(#gr)" stroke-width="10" stroke-linecap="round" stroke-dasharray="364.4" transform="rotate(-90 620 124)" style="animation:g 8s infinite"/>
+<text x="620" y="160" text-anchor="middle" class="dim" style="font-size:11px">/ 100</text>
+<text x="620" y="215" text-anchor="middle" class="dim" style="font-size:12px">risk score</text>
+<text x="776" y="88" text-anchor="middle" class="dim" style="font-size:11px">daily recalc</text>
+<text x="776" y="102" text-anchor="middle" class="dim" style="font-size:11px">last 14 days</text>
+<line x1="712" y1="204" x2="840" y2="204" stroke="#21262d"/>
+<path d="M715 176 L724 164 L733 168 L742 152 L751 156 L760 140 L769 144 L778 132 L787 136 L796 124 L805 128 L814 116 L823 120 L832 108" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="200" style="animation:sp 8s infinite"/>
+<circle cx="832" cy="108" r="4" fill="#58a6ff" style="opacity:0;animation:ld 8s infinite"/>
+</svg>
