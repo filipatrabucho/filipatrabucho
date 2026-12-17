@@ -55,6 +55,10 @@ Full rewrite of the authentication system: tokens, permissions, password recover
 **Legacy System Modernization (C# → Laravel)**
 Rebuilt critical modules with an updated architecture and optimized database design.
 
+<p align="center">
+  <img src="assets/legacy.svg" alt="Animated rewrite: a C# service class being rebuilt line by line as a Laravel repository" width="100%" />
+</p>
+
 ## Deployment & Operations
 
 CI/CD automation, logging, worker management, PM2, SSL, and backup routines.

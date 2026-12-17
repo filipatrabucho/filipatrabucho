@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="270" viewBox="0 0 860 270">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;white-space:pre}
+.dim{fill:#8b949e}.h{fill:#f0f6fc;font-size:14px;font-weight:bold}
+@keyframes h0{0%,8%{fill:transparent}8.5%,18%{fill:#1f2937}18.5%,100%{fill:transparent}}
+@keyframes o0{0%,18%{opacity:1}19%,94%{opacity:.3}98%,100%{opacity:1}}
+@keyframes w0{0%,8%{clip-path:inset(0 100% 0 0)}18%,94%{clip-path:inset(0 0 0 0)}95%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes h1{0%,24%{fill:transparent}24.5%,34%{fill:#1f2937}34.5%,100%{fill:transparent}}
+@keyframes o1{0%,34%{opacity:1}35%,94%{opacity:.3}98%,100%{opacity:1}}
+@keyframes w1{0%,24%{clip-path:inset(0 100% 0 0)}34%,94%{clip-path:inset(0 0 0 0)}95%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes h2{0%,40%{fill:transparent}40.5%,50%{fill:#1f2937}50.5%,100%{fill:transparent}}
+@keyframes o2{0%,50%{opacity:1}51%,94%{opacity:.3}98%,100%{opacity:1}}
+@keyframes w2{0%,40%{clip-path:inset(0 100% 0 0)}50%,94%{clip-path:inset(0 0 0 0)}95%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes h3{0%,56%{fill:transparent}56.5%,66%{fill:#1f2937}66.5%,100%{fill:transparent}}
+@keyframes o3{0%,66%{opacity:1}67%,94%{opacity:.3}98%,100%{opacity:1}}
+@keyframes w3{0%,56%{clip-path:inset(0 100% 0 0)}66%,94%{clip-path:inset(0 0 0 0)}95%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes dim{0%,68%{opacity:1}72%,94%{opacity:.45}98%,100%{opacity:1}}
+@keyframes on{0%,68%{opacity:0}72%,94%{opacity:1}98%,100%{opacity:0}}
+@keyframes glow{0%,68%{stroke:#30363d}72%,94%{stroke:#3fb950}98%,100%{stroke:#30363d}}
+@keyframes bar{0%,8%{width:0}66%,94%{width:620px}98%,100%{width:0}}
+</style>
+<rect x="1" y="1" width="858" height="268" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="430" y="32" text-anchor="middle" class="dim" style="font-size:12px">legacy modernization · C# → Laravel · new architecture, optimized schema</text>
+<g style="animation:dim 9s infinite"><rect x="30" y="52" width="390" height="160" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+<circle cx="50" cy="74" r="6" fill="#9b4f96"/><text x="64" y="79" class="h">Legacy · C#</text></g>
+<text x="406" y="79" text-anchor="end" class="dim" style="font-size:11px;opacity:0;animation:on 9s infinite">retired</text>
+<rect x="440" y="52" width="390" height="160" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2" style="animation:glow 9s infinite"/>
+<circle cx="460" cy="74" r="6" fill="#ff2d20"/><text x="474" y="79" class="h">Laravel · PHP</text>
+<g style="opacity:0;animation:on 9s infinite"><rect x="768" y="65" width="48" height="18" rx="9" fill="#238636"/><text x="792" y="78" text-anchor="middle" style="fill:#fff;font-size:11px">live</text></g>
+<rect x="36" y="96" width="378" height="22" rx="4" style="animation:h0 9s infinite"/>
+<rect x="446" y="96" width="378" height="22" rx="4" style="animation:h0 9s infinite"/>
+<text x="46" y="112" style="animation:o0 9s infinite"><tspan style="fill:#ff7b72">public class </tspan><tspan style="fill:#79c0ff">ClientService</tspan><tspan style="fill:#f0f6fc"> {</tspan></text>
+<text x="456" y="112" style="clip-path:inset(0 100% 0 0);animation:w0 9s infinite;animation-timing-function:steps(24,end)"><tspan style="fill:#ff7b72">class </tspan><tspan style="fill:#79c0ff">ClientRepository</tspan><tspan style="fill:#f0f6fc"> {</tspan></text>
+<rect x="36" y="120" width="378" height="22" rx="4" style="animation:h1 9s infinite"/>
+<rect x="446" y="120" width="378" height="22" rx="4" style="animation:h1 9s infinite"/>
+<text x="46" y="136" style="animation:o1 9s infinite"><tspan style="fill:#ff7b72">  public </tspan><tspan style="fill:#79c0ff">List&lt;Client&gt; </tspan><tspan style="fill:#d2a8ff">GetActive</tspan><tspan style="fill:#f0f6fc">() {</tspan></text>
+<text x="456" y="136" style="clip-path:inset(0 100% 0 0);animation:w1 9s infinite;animation-timing-function:steps(40,end)"><tspan style="fill:#ff7b72">  public function </tspan><tspan style="fill:#d2a8ff">active</tspan><tspan style="fill:#f0f6fc">(): </tspan><tspan style="fill:#79c0ff">Collection</tspan><tspan style="fill:#f0f6fc"> {</tspan></text>
+<rect x="36" y="144" width="378" height="22" rx="4" style="animation:h2 9s infinite"/>
+<rect x="446" y="144" width="378" height="22" rx="4" style="animation:h2 9s infinite"/>
+<text x="46" y="160" style="animation:o2 9s infinite"><tspan style="fill:#ff7b72">    var </tspan><tspan style="fill:#f0f6fc">cmd = </tspan><tspan style="fill:#ff7b72">new </tspan><tspan style="fill:#79c0ff">SqlCommand</tspan><tspan style="fill:#f0f6fc">(sql, conn);</tspan></text>
+<text x="456" y="160" style="clip-path:inset(0 100% 0 0);animation:w2 9s infinite;animation-timing-function:steps(36,end)"><tspan style="fill:#ff7b72">    return </tspan><tspan style="fill:#79c0ff">Client</tspan><tspan style="fill:#f0f6fc">::query()-&gt;</tspan><tspan style="fill:#d2a8ff">active</tspan><tspan style="fill:#f0f6fc">()</tspan></text>
+<rect x="36" y="168" width="378" height="22" rx="4" style="animation:h3 9s infinite"/>
+<rect x="446" y="168" width="378" height="22" rx="4" style="animation:h3 9s infinite"/>
+<text x="46" y="184" style="animation:o3 9s infinite"><tspan style="fill:#ff7b72">    return </tspan><tspan style="fill:#d2a8ff">Map</tspan><tspan style="fill:#f0f6fc">(cmd.ExecuteReader()); }</tspan></text>
+<text x="456" y="184" style="clip-path:inset(0 100% 0 0);animation:w3 9s infinite;animation-timing-function:steps(26,end)"><tspan style="fill:#f0f6fc">      -&gt;</tspan><tspan style="fill:#d2a8ff">latest</tspan><tspan style="fill:#f0f6fc">()-&gt;</tspan><tspan style="fill:#d2a8ff">get</tspan><tspan style="fill:#f0f6fc">(); }</tspan></text>
+<text x="30" y="244" class="dim" style="font-size:12px">modules rebuilt</text>
+<rect x="210" y="234" width="620" height="12" rx="6" fill="#21262d"/>
+<rect x="210" y="234" height="12" rx="6" fill="#3fb950" style="width:0;animation:bar 9s linear infinite"/>
+</svg>
