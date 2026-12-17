@@ -63,6 +63,10 @@ Rebuilt critical modules with an updated architecture and optimized database des
 
 CI/CD automation, logging, worker management, PM2, SSL, and backup routines.
 
+<p align="center">
+  <img src="assets/deploy.svg" alt="Animated deploy pipeline: push, test, build, deploy, with SSL, PM2 workers, backups and logs status tiles" width="100%" />
+</p>
+
 ## Mentoring
 
 Onboarding new team members (juniors and interns) into the stack and project practices.
