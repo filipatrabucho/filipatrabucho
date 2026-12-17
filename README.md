@@ -1,6 +1,6 @@
-<!-- HEADER -->
-<h1 align="center">Ana Trabucho</h1>
-<h3 align="center">Full-Stack Developer</h3>
+<p align="center">
+  <img src="assets/header.svg" alt="Terminal: Ana Trabucho, Full-Stack Developer — Laravel, React, Node.js, Docker, MySQL — Almada, Portugal" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -9,12 +9,6 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
-
-<p align="center">
-  Almada, Portugal · PT / EN / FR
-</p>
-
----
 
 ## About Me
 
@@ -40,11 +34,23 @@ I'm particularly interested in:
 **Invoicing Automation (Primavera Integration)**
 End-to-end invoicing pipeline — API calls, database persistence, PDF generation, and final delivery — with zero manual intervention.
 
+<p align="center">
+  <img src="assets/pipeline.svg" alt="Animated pipeline: API → MySQL → PDF → Delivered" width="100%" />
+</p>
+
 **Financial Scoring Engine**
 Rules engine handling hundreds of conditions, with daily recalculation, state history, and associated reporting.
 
+<p align="center">
+  <img src="assets/scoring.svg" alt="Animated scoring engine: rules evaluated one by one, score gauge filling to 78, daily history chart" width="100%" />
+</p>
+
 **Authentication Migration (Firebase → Laravel Sanctum)**
 Full rewrite of the authentication system: tokens, permissions, password recovery, and email delivery.
+
+<p align="center">
+  <img src="assets/auth.svg" alt="Animated migration: tokens, permissions, password recovery and email delivery moving from Firebase Auth to Laravel Sanctum" width="100%" />
+</p>
 
 **Legacy System Modernization (C# → Laravel)**
 Rebuilt critical modules with an updated architecture and optimized database design.
@@ -59,12 +65,12 @@ Onboarding new team members (juniors and interns) into the stack and project pra
 
 ## Languages
 
-| Idioma | Nível |
+| Language | Level |
 |---|---|
-| Português | Nativo |
-| Inglês | Fluente |
-| Francês | Intermédio |
+| Portuguese | Native |
+| English | Fluent |
+| French | Intermediate |
 
-## Contacto
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/filipatrabucho) · [GitHub](https://github.com/filipatrabucho)
